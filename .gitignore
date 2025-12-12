@@ -1,0 +1,6 @@
+signenv/
+__pycache__/
+*.pyc
+exports/
+*.zip
+*.csv
